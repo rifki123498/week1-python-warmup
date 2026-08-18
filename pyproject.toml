@@ -1,0 +1,19 @@
+[project]
+name = "week1-python-warmup"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rifqi", email = "rifqitho@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic>=2.13.4",
+]
+
+[project.scripts]
+week1-python-warmup = "week1_python_warmup:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
